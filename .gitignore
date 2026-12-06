@@ -1,0 +1,19 @@
+# Compiled files
+*.o
+bench
+*.out
+*.a
+*.so
+
+# Debugging files
+*.dSYM/
+core
+
+# Backup files
+*~
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
